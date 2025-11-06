@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Manager</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>New Employees</h2>
+    <form id="employee-form">
+      <div class="input-row">
+        <div>
+          <label for="name">Enter Name</label>
+          <input type="text" id="name" placeholder="Name">
+        </div>
+        <div>
+          <label for="profession">Enter Profession</label>
+          <input type="text" id="profession" placeholder="Profession">
+        </div>
+        <div>
+          <label for="age">Enter Age</label>
+          <input type="number" id="age" placeholder="Age" min="1">
+        </div>
+      </div>
+      <button type="submit" id="add-user-btn">Add User</button>
+    </form>
+    <div id="message"></div>
+    <h3>Added Employees</h3>
+    <div id="employee-list">
+      <p class="empty-msg">You have 0 Employees.</p>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
